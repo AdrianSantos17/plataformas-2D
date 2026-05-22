@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - ataqueJugador
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - suelo
+  - monedas
+  - corazon
+  - peligros
+  - meta
+  - enemigos
+  - ataqueEnemigo
+  - mataEnemigos
+  - jugador
+  - ataqueJugador
+  - proyectiles
+  - invensible
+  - final
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: fondo0
+    uniqueID: 3154277173
+    locked: 0
+  - name: fondo
+    uniqueID: 3596209007
+    locked: 0
+  - name: fondo2
+    uniqueID: 1508084625
+    locked: 0
+  - name: fondo 3
+    uniqueID: 2360534181
+    locked: 0
+  - name: fondo4
+    uniqueID: 1827313685
+    locked: 0
+  - name: fondo 5
+    uniqueID: 2180032861
+    locked: 0
+  - name: meta
+    uniqueID: 1680815553
+    locked: 0
+  - name: adornos
+    uniqueID: 3250326779
+    locked: 0
+  - name: plataformas
+    uniqueID: 938380019
+    locked: 0
+  - name: peligros
+    uniqueID: 734182767
+    locked: 0
+  - name: premios
+    uniqueID: 1891381755
+    locked: 0
+  - name: personajes
+    uniqueID: 2989098039
+    locked: 0
+  - name: enemigos
+    uniqueID: 2494386925
+    locked: 0
+  m_RenderingLayers:
+  - Default

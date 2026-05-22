@@ -1,0 +1,1443 @@
+fileFormatVersion: 2
+guid: 4d814eca86b994d4690085e684971e5f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7135689209669991348
+    second: skeleton base outline v2-Sheet_0
+  - first:
+      213: -721737672050871914
+    second: skeleton base outline v2-Sheet_1
+  - first:
+      213: -8740128433055066964
+    second: skeleton base outline v2-Sheet_2
+  - first:
+      213: 1621262047813541110
+    second: skeleton base outline v2-Sheet_3
+  - first:
+      213: -1663811044380270562
+    second: skeleton base outline v2-Sheet_4
+  - first:
+      213: -234015178666841534
+    second: skeleton base outline v2-Sheet_5
+  - first:
+      213: -3186181803762465866
+    second: skeleton base outline v2-Sheet_6
+  - first:
+      213: 6090102014531562180
+    second: skeleton base outline v2-Sheet_7
+  - first:
+      213: -8307914899409688859
+    second: skeleton base outline v2-Sheet_8
+  - first:
+      213: 3715429080576061446
+    second: skeleton base outline v2-Sheet_9
+  - first:
+      213: -6708805338878637625
+    second: skeleton base outline v2-Sheet_10
+  - first:
+      213: -4701198591541590410
+    second: skeleton base outline v2-Sheet_11
+  - first:
+      213: -8710769154701484801
+    second: skeleton base outline v2-Sheet_12
+  - first:
+      213: 7856935374472038237
+    second: skeleton base outline v2-Sheet_13
+  - first:
+      213: -1478610375063767069
+    second: skeleton base outline v2-Sheet_14
+  - first:
+      213: -6745771315688602615
+    second: skeleton base outline v2-Sheet_15
+  - first:
+      213: 2643197757103421657
+    second: skeleton base outline v2-Sheet_16
+  - first:
+      213: 8144118921902142307
+    second: skeleton base outline v2-Sheet_17
+  - first:
+      213: 3602682101467538005
+    second: skeleton base outline v2-Sheet_18
+  - first:
+      213: 7652722722539719195
+    second: skeleton base outline v2-Sheet_19
+  - first:
+      213: -5200157432842742475
+    second: skeleton base outline v2-Sheet_20
+  - first:
+      213: -4737405251057627077
+    second: skeleton base outline v2-Sheet_21
+  - first:
+      213: -1002295991909848877
+    second: skeleton base outline v2-Sheet_22
+  - first:
+      213: -3229992458235699763
+    second: skeleton base outline v2-Sheet_23
+  - first:
+      213: 2068429920545444127
+    second: skeleton base outline v2-Sheet_24
+  - first:
+      213: -8272027448681535692
+    second: skeleton base outline v2-Sheet_25
+  - first:
+      213: -4307352311177293958
+    second: skeleton base outline v2-Sheet_26
+  - first:
+      213: -7218558927384099159
+    second: skeleton base outline v2-Sheet_27
+  - first:
+      213: 8869146466488075107
+    second: skeleton base outline v2-Sheet_28
+  - first:
+      213: 979361237932642694
+    second: skeleton base outline v2-Sheet_29
+  - first:
+      213: 508905888844347041
+    second: skeleton base outline v2-Sheet_30
+  - first:
+      213: -777958797756543602
+    second: skeleton base outline v2-Sheet_31
+  - first:
+      213: 5106577990924612024
+    second: skeleton base outline v2-Sheet_32
+  - first:
+      213: 8653123380435025073
+    second: skeleton base outline v2-Sheet_33
+  - first:
+      213: 8184620148401094998
+    second: skeleton base outline v2-Sheet_34
+  - first:
+      213: -7269373754648070213
+    second: skeleton base outline v2-Sheet_35
+  - first:
+      213: 3335137900140369010
+    second: skeleton base outline v2-Sheet_36
+  - first:
+      213: -7565385435980179633
+    second: skeleton base outline v2-Sheet_37
+  - first:
+      213: -2369489237120105192
+    second: skeleton base outline v2-Sheet_38
+  - first:
+      213: -1073366604315149386
+    second: skeleton base outline v2-Sheet_39
+  - first:
+      213: 3868113687754015795
+    second: skeleton base outline v2-Sheet_40
+  - first:
+      213: -1946253204358622358
+    second: skeleton base outline v2-Sheet_41
+  - first:
+      213: -1786643437412841438
+    second: skeleton base outline v2-Sheet_42
+  - first:
+      213: 8195454755355510714
+    second: skeleton base outline v2-Sheet_43
+  - first:
+      213: 1380207626844983335
+    second: skeleton base outline v2-Sheet_44
+  - first:
+      213: -7314623474843627795
+    second: skeleton base outline v2-Sheet_45
+  - first:
+      213: -3914976129200072802
+    second: skeleton base outline v2-Sheet_46
+  - first:
+      213: -6554337239669171162
+    second: skeleton base outline v2-Sheet_47
+  - first:
+      213: -8272102537202604214
+    second: skeleton base outline v2-Sheet_48
+  - first:
+      213: 1262259870728531810
+    second: skeleton base outline v2-Sheet_49
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 335
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bbb7f9978f070360800000000000000
+      internalID: 7135689209669991348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 335
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691f364496fdbf5f0800000000000000
+      internalID: -721737672050871914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 335
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca416705f73d4b680800000000000000
+      internalID: -8740128433055066964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 335
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc9fbf1e31ef7610800000000000000
+      internalID: 1621262047813541110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 335
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10a75e9ba4f8e8e0800000000000000
+      internalID: -1663811044380270562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 335
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a63835f6c90ccf0800000000000000
+      internalID: -234015178666841534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 335
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3cce4d78868c3d0800000000000000
+      internalID: -3186181803762465866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 335
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca6b06f383648450800000000000000
+      internalID: 6090102014531562180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 335
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e6a28c8a6b54bc80800000000000000
+      internalID: -8307914899409688859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 335
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60074e7401bdf8330800000000000000
+      internalID: 3715429080576061446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 335
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c905ecc61985e2a0800000000000000
+      internalID: -6708805338878637625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 271
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 676c89cf9ccf1ceb0800000000000000
+      internalID: -4701198591541590410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 271
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc969dfa912d1780800000000000000
+      internalID: -8710769154701484801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 271
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d574b926811790d60800000000000000
+      internalID: 7856935374472038237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 271
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e7fd19a2bbea7be0800000000000000
+      internalID: -1478610375063767069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 271
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9048c50aab43262a0800000000000000
+      internalID: -6745771315688602615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 271
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d832471b568ea420800000000000000
+      internalID: 2643197757103421657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 271
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 363b3849209b50170800000000000000
+      internalID: 8144118921902142307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 271
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55261a0984c4ff130800000000000000
+      internalID: 3602682101467538005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 207
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1a4a8135cee33a60800000000000000
+      internalID: 7652722722539719195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 207
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5351d4fcd5455d7b0800000000000000
+      internalID: -5200157432842742475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 207
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b30d3a5260b514eb0800000000000000
+      internalID: -4737405251057627077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 207
+        width: 38
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d86a621b112712f0800000000000000
+      internalID: -1002295991909848877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 207
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd9ba3f8f2cc23d0800000000000000
+      internalID: -3229992458235699763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 207
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1196e0cd0a84bc10800000000000000
+      internalID: 2068429920545444127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 207
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4376e0dccdad33d80800000000000000
+      internalID: -8272027448681535692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 207
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7fc1d1f4e53934c0800000000000000
+      internalID: -4307352311177293958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 207
+        width: 16
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a6cb0fa6e682db90800000000000000
+      internalID: -7218558927384099159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 207
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 363cee378b9851b70800000000000000
+      internalID: 8869146466488075107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 143
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68113c56bd3679d00800000000000000
+      internalID: 979361237932642694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 143
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a6fba8a53fff0700800000000000000
+      internalID: 508905888844347041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_31
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 143
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8dc4d168922435f0800000000000000
+      internalID: -777958797756543602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_32
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 143
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1b3ee70a53ed640800000000000000
+      internalID: 5106577990924612024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_33
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 143
+        width: 20
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bcf4784ed1161870800000000000000
+      internalID: 8653123380435025073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_34
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 143
+        width: 22
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 651c3f639ac959170800000000000000
+      internalID: 8184620148401094998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_35
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 143
+        width: 36
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb777aeb51ffd1b90800000000000000
+      internalID: -7269373754648070213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_36
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 143
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2741fc6ff3ac84e20800000000000000
+      internalID: 3335137900140369010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_37
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 143
+        width: 31
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f47dc73770a520790800000000000000
+      internalID: -7565385435980179633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_38
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 143
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 815485ac712ed1fd0800000000000000
+      internalID: -2369489237120105192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_39
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 143
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb3704a2c2aa11f0800000000000000
+      internalID: -1073366604315149386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_40
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 143
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3348765a7ec4ea530800000000000000
+      internalID: 3868113687754015795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_41
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 79
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a631d37b5058df4e0800000000000000
+      internalID: -1946253204358622358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_42
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 79
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22889bc72419437e0800000000000000
+      internalID: -1786643437412841438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_43
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 15
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab740c9bdaa1cb170800000000000000
+      internalID: 8195454755355510714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_44
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 15
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7205162268b772310800000000000000
+      internalID: 1380207626844983335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_45
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 15
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee463444bc3d7a90800000000000000
+      internalID: -7314623474843627795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_46
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 15
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9755e2f3f53ba9c0800000000000000
+      internalID: -3914976129200072802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_47
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 32
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62c9763c1015a05a0800000000000000
+      internalID: -6554337239669171162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_48
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 15
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a476e64e196933d80800000000000000
+      internalID: -8272102537202604214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton base outline v2-Sheet_49
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 15
+        width: 27
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f21092aa2748110800000000000000
+      internalID: 1262259870728531810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      skeleton base outline v2-Sheet_0: 7135689209669991348
+      skeleton base outline v2-Sheet_1: -721737672050871914
+      skeleton base outline v2-Sheet_10: -6708805338878637625
+      skeleton base outline v2-Sheet_11: -4701198591541590410
+      skeleton base outline v2-Sheet_12: -8710769154701484801
+      skeleton base outline v2-Sheet_13: 7856935374472038237
+      skeleton base outline v2-Sheet_14: -1478610375063767069
+      skeleton base outline v2-Sheet_15: -6745771315688602615
+      skeleton base outline v2-Sheet_16: 2643197757103421657
+      skeleton base outline v2-Sheet_17: 8144118921902142307
+      skeleton base outline v2-Sheet_18: 3602682101467538005
+      skeleton base outline v2-Sheet_19: 7652722722539719195
+      skeleton base outline v2-Sheet_2: -8740128433055066964
+      skeleton base outline v2-Sheet_20: -5200157432842742475
+      skeleton base outline v2-Sheet_21: -4737405251057627077
+      skeleton base outline v2-Sheet_22: -1002295991909848877
+      skeleton base outline v2-Sheet_23: -3229992458235699763
+      skeleton base outline v2-Sheet_24: 2068429920545444127
+      skeleton base outline v2-Sheet_25: -8272027448681535692
+      skeleton base outline v2-Sheet_26: -4307352311177293958
+      skeleton base outline v2-Sheet_27: -7218558927384099159
+      skeleton base outline v2-Sheet_28: 8869146466488075107
+      skeleton base outline v2-Sheet_29: 979361237932642694
+      skeleton base outline v2-Sheet_3: 1621262047813541110
+      skeleton base outline v2-Sheet_30: 508905888844347041
+      skeleton base outline v2-Sheet_31: -777958797756543602
+      skeleton base outline v2-Sheet_32: 5106577990924612024
+      skeleton base outline v2-Sheet_33: 8653123380435025073
+      skeleton base outline v2-Sheet_34: 8184620148401094998
+      skeleton base outline v2-Sheet_35: -7269373754648070213
+      skeleton base outline v2-Sheet_36: 3335137900140369010
+      skeleton base outline v2-Sheet_37: -7565385435980179633
+      skeleton base outline v2-Sheet_38: -2369489237120105192
+      skeleton base outline v2-Sheet_39: -1073366604315149386
+      skeleton base outline v2-Sheet_4: -1663811044380270562
+      skeleton base outline v2-Sheet_40: 3868113687754015795
+      skeleton base outline v2-Sheet_41: -1946253204358622358
+      skeleton base outline v2-Sheet_42: -1786643437412841438
+      skeleton base outline v2-Sheet_43: 8195454755355510714
+      skeleton base outline v2-Sheet_44: 1380207626844983335
+      skeleton base outline v2-Sheet_45: -7314623474843627795
+      skeleton base outline v2-Sheet_46: -3914976129200072802
+      skeleton base outline v2-Sheet_47: -6554337239669171162
+      skeleton base outline v2-Sheet_48: -8272102537202604214
+      skeleton base outline v2-Sheet_49: 1262259870728531810
+      skeleton base outline v2-Sheet_5: -234015178666841534
+      skeleton base outline v2-Sheet_6: -3186181803762465866
+      skeleton base outline v2-Sheet_7: 6090102014531562180
+      skeleton base outline v2-Sheet_8: -8307914899409688859
+      skeleton base outline v2-Sheet_9: 3715429080576061446
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

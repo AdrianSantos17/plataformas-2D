@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: c8e4c7494f8c8764883d295d9c331282
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6040953251023973149
+    second: rat base outline v2-Sheet_0
+  - first:
+      213: -7595939089827703993
+    second: rat base outline v2-Sheet_1
+  - first:
+      213: -2236573050730789711
+    second: rat base outline v2-Sheet_2
+  - first:
+      213: -7468895580160089446
+    second: rat base outline v2-Sheet_3
+  - first:
+      213: 1839053354819837162
+    second: rat base outline v2-Sheet_4
+  - first:
+      213: 1670046389264883712
+    second: rat base outline v2-Sheet_5
+  - first:
+      213: -4794458881571386799
+    second: rat base outline v2-Sheet_6
+  - first:
+      213: -932747664617919920
+    second: rat base outline v2-Sheet_7
+  - first:
+      213: -7697330228073221328
+    second: rat base outline v2-Sheet_8
+  - first:
+      213: 8162306114095676340
+    second: rat base outline v2-Sheet_9
+  - first:
+      213: 4778495596008513815
+    second: rat base outline v2-Sheet_10
+  - first:
+      213: -171469200427257091
+    second: rat base outline v2-Sheet_11
+  - first:
+      213: 364103484703584786
+    second: rat base outline v2-Sheet_12
+  - first:
+      213: 1738325495203918954
+    second: rat base outline v2-Sheet_13
+  - first:
+      213: 4543224287437427610
+    second: rat base outline v2-Sheet_14
+  - first:
+      213: -6326572502859420033
+    second: rat base outline v2-Sheet_15
+  - first:
+      213: -8418348827052122037
+    second: rat base outline v2-Sheet_16
+  - first:
+      213: -4878840270986900321
+    second: rat base outline v2-Sheet_17
+  - first:
+      213: 5007915734262629107
+    second: rat base outline v2-Sheet_18
+  - first:
+      213: 1942284002868628603
+    second: rat base outline v2-Sheet_19
+  - first:
+      213: -5506042283288606919
+    second: rat base outline v2-Sheet_20
+  - first:
+      213: -5696114071957071004
+    second: rat base outline v2-Sheet_21
+  - first:
+      213: 2786007697894619410
+    second: rat base outline v2-Sheet_22
+  - first:
+      213: -8670965714742729928
+    second: rat base outline v2-Sheet_23
+  - first:
+      213: -5745048170457829293
+    second: rat base outline v2-Sheet_24
+  - first:
+      213: -7141693809485703245
+    second: rat base outline v2-Sheet_25
+  - first:
+      213: -102846940982020079
+    second: rat base outline v2-Sheet_26
+  - first:
+      213: 8248653990181232811
+    second: rat base outline v2-Sheet_27
+  - first:
+      213: 2935791917390532082
+    second: rat base outline v2-Sheet_28
+  - first:
+      213: -6591880028033552256
+    second: rat base outline v2-Sheet_29
+  - first:
+      213: -4469431864711100115
+    second: rat base outline v2-Sheet_30
+  - first:
+      213: -2504576123267659243
+    second: rat base outline v2-Sheet_31
+  - first:
+      213: -7634927057507061691
+    second: rat base outline v2-Sheet_32
+  - first:
+      213: 5564214459890680566
+    second: rat base outline v2-Sheet_33
+  - first:
+      213: 6797378722228708418
+    second: rat base outline v2-Sheet_34
+  - first:
+      213: -6178864242958545134
+    second: rat base outline v2-Sheet_35
+  - first:
+      213: -4727522337439346628
+    second: rat base outline v2-Sheet_36
+  - first:
+      213: -5467125787824063484
+    second: rat base outline v2-Sheet_37
+  - first:
+      213: -7893185491579491232
+    second: rat base outline v2-Sheet_38
+  - first:
+      213: -3657211421302728707
+    second: rat base outline v2-Sheet_39
+  - first:
+      213: -220023874141659059
+    second: rat base outline v2-Sheet_40
+  - first:
+      213: 6202565140339945577
+    second: rat base outline v2-Sheet_41
+  - first:
+      213: -5853244861180628478
+    second: rat base outline v2-Sheet_42
+  - first:
+      213: -142083253123601719
+    second: rat base outline v2-Sheet_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 463
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e499f746093a2ca0800000000000000
+      internalID: -6040953251023973149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 463
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 743d05f84adc59690800000000000000
+      internalID: -7595939089827703993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 463
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b4caf409a816f0e0800000000000000
+      internalID: -2236573050730789711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 463
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a92a210ba07295890800000000000000
+      internalID: -7468895580160089446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 463
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aecd6015841a58910800000000000000
+      internalID: 1839053354819837162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 463
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 000ae8eb7523d2710800000000000000
+      internalID: 1670046389264883712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 463
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a88b1ac09a67db0800000000000000
+      internalID: -4794458881571386799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 463
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05aaf51e0f63e03f0800000000000000
+      internalID: -932747664617919920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 463
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 033b1d490f69d2590800000000000000
+      internalID: -7697330228073221328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 463
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bbfbae3a26564170800000000000000
+      internalID: 8162306114095676340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 399
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7112bd05d60a05240800000000000000
+      internalID: 4778495596008513815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 399
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df2fc92bba1de9df0800000000000000
+      internalID: -171469200427257091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 399
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2123d33b03e8d0500800000000000000
+      internalID: 364103484703584786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 399
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6472ade3d5cf1810800000000000000
+      internalID: 1738325495203918954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 399
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9392ab1b66cc0f30800000000000000
+      internalID: 4543224287437427610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 399
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e6f4904df7338a0800000000000000
+      internalID: -6326572502859420033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 399
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b406b3818540c2b80800000000000000
+      internalID: -8418348827052122037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 399
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9c84fb6f90ea4cb0800000000000000
+      internalID: -4878840270986900321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 335
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f240d5c3d0bf7540800000000000000
+      internalID: 5007915734262629107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 335
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c88eb820164fa10800000000000000
+      internalID: 1942284002868628603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 335
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9374d4237bb9693b0800000000000000
+      internalID: -5506042283288606919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 271
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b15ec4e6653f0b0800000000000000
+      internalID: -5696114071957071004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 271
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21933868d33e9a620800000000000000
+      internalID: 2786007697894619410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 273
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8332b298f9a8aa780800000000000000
+      internalID: -8670965714742729928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 208
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3507a56a02d7540b0800000000000000
+      internalID: -5745048170457829293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 208
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b79ffe815b93ec90800000000000000
+      internalID: -7141693809485703245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 208
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 118f788804d929ef0800000000000000
+      internalID: -102846940982020079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 143
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba06cdfc91b197270800000000000000
+      internalID: 8248653990181232811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 143
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd8682c1370eb820800000000000000
+      internalID: 2935791917390532082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 143
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 080711f2a00f484a0800000000000000
+      internalID: -6591880028033552256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 143
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d29451c266369f1c0800000000000000
+      internalID: -4469431864711100115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_31
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 143
+        width: 40
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51ac4b32945fd3dd0800000000000000
+      internalID: -2504576123267659243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_32
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 143
+        width: 43
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 540f543fa4a4b0690800000000000000
+      internalID: -7634927057507061691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_33
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 143
+        width: 41
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f240ef129f083d40800000000000000
+      internalID: 5564214459890680566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_34
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 143
+        width: 32
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 244ad3e0fe3255e50800000000000000
+      internalID: 6797378722228708418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_35
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 143
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21fc71345b3404aa0800000000000000
+      internalID: -6178864242958545134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_36
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 79
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3014394b77746eb0800000000000000
+      internalID: -4727522337439346628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_37
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 79
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40c7e52ef0ed024b0800000000000000
+      internalID: -5467125787824063484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_38
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 15
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c23248d95c57290800000000000000
+      internalID: -7893185491579491232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_39
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 15
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df7dfbcc699fe3dc0800000000000000
+      internalID: -3657211421302728707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_40
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 15
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d406ea3c37152fcf0800000000000000
+      internalID: -220023874141659059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_41
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 15
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960fe2ee120f31650800000000000000
+      internalID: 6202565140339945577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_42
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 15
+        width: 36
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 202b2f18fc815cea0800000000000000
+      internalID: -5853244861180628478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rat base outline v2-Sheet_43
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 15
+        width: 36
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca2909b808370ef0800000000000000
+      internalID: -142083253123601719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rat base outline v2-Sheet_0: -6040953251023973149
+      rat base outline v2-Sheet_1: -7595939089827703993
+      rat base outline v2-Sheet_10: 4778495596008513815
+      rat base outline v2-Sheet_11: -171469200427257091
+      rat base outline v2-Sheet_12: 364103484703584786
+      rat base outline v2-Sheet_13: 1738325495203918954
+      rat base outline v2-Sheet_14: 4543224287437427610
+      rat base outline v2-Sheet_15: -6326572502859420033
+      rat base outline v2-Sheet_16: -8418348827052122037
+      rat base outline v2-Sheet_17: -4878840270986900321
+      rat base outline v2-Sheet_18: 5007915734262629107
+      rat base outline v2-Sheet_19: 1942284002868628603
+      rat base outline v2-Sheet_2: -2236573050730789711
+      rat base outline v2-Sheet_20: -5506042283288606919
+      rat base outline v2-Sheet_21: -5696114071957071004
+      rat base outline v2-Sheet_22: 2786007697894619410
+      rat base outline v2-Sheet_23: -8670965714742729928
+      rat base outline v2-Sheet_24: -5745048170457829293
+      rat base outline v2-Sheet_25: -7141693809485703245
+      rat base outline v2-Sheet_26: -102846940982020079
+      rat base outline v2-Sheet_27: 8248653990181232811
+      rat base outline v2-Sheet_28: 2935791917390532082
+      rat base outline v2-Sheet_29: -6591880028033552256
+      rat base outline v2-Sheet_3: -7468895580160089446
+      rat base outline v2-Sheet_30: -4469431864711100115
+      rat base outline v2-Sheet_31: -2504576123267659243
+      rat base outline v2-Sheet_32: -7634927057507061691
+      rat base outline v2-Sheet_33: 5564214459890680566
+      rat base outline v2-Sheet_34: 6797378722228708418
+      rat base outline v2-Sheet_35: -6178864242958545134
+      rat base outline v2-Sheet_36: -4727522337439346628
+      rat base outline v2-Sheet_37: -5467125787824063484
+      rat base outline v2-Sheet_38: -7893185491579491232
+      rat base outline v2-Sheet_39: -3657211421302728707
+      rat base outline v2-Sheet_4: 1839053354819837162
+      rat base outline v2-Sheet_40: -220023874141659059
+      rat base outline v2-Sheet_41: 6202565140339945577
+      rat base outline v2-Sheet_42: -5853244861180628478
+      rat base outline v2-Sheet_43: -142083253123601719
+      rat base outline v2-Sheet_5: 1670046389264883712
+      rat base outline v2-Sheet_6: -4794458881571386799
+      rat base outline v2-Sheet_7: -932747664617919920
+      rat base outline v2-Sheet_8: -7697330228073221328
+      rat base outline v2-Sheet_9: 8162306114095676340
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
